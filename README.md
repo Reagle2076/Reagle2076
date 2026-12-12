@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm Dawei Chi 👋
 
-<!--
-**Reagle2076/Reagle2076** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer with a B.S. in Computer Science (Game Production) from **Drexel University**.
+I build gameplay systems and UI in Unity / C#, and I care about how a game feels in the player's hands — from menus and HUD feedback to enemy behavior and boss fights.
 
-Here are some ideas to get you started:
+- 🏆 **Nature's Grave** — 2nd Place, Gaming Category, Drexel CCI Senior Project Showcase 2021–22
+- 🎮 Currently working on new 2D and 3D game projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+
+| | Project | My Role | Links |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/Reagle2076/Natures-Grave/main/docs/images/title.jpg" width="220"> | **Nature's Grave**<br>2D top-down action game · senior project · award-winning | UI/UX Developer — menu system, key rebinding, HUD, save slots | [Repo](https://github.com/Reagle2076/Natures-Grave) · [Trailer](https://youtu.be/5EvClqt6AeY) · [Play](https://hab79.itch.io/natures-grave) |
+| <img src="https://raw.githubusercontent.com/Reagle2076/Lucid-Flight/main/docs/images/title.png" width="220"> | **Lucid Flight**<br>2D roguelike platformer · team project | Gameplay programmer — enemy AI, bosses, power-ups, level systems | [Repo](https://github.com/Reagle2076/Lucid-Flight) · [Trailer](https://youtu.be/yJJBldHnrrw) |
+| <img src="https://raw.githubusercontent.com/Reagle2076/The-Void-Above/main/docs/images/hero.jpg" width="220"> | **The Void Above**<br>3D sci-fi action-adventure · team project | Enemy AI, opening cutscene, UI | [Repo](https://github.com/Reagle2076/The-Void-Above) · [Trailer](https://youtu.be/yDqHfcRXDhk) · [Play](https://ahnafnafee.itch.io/thevoidabove) |
+
+### Tools
+
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godotengine&logoColor=white)
+![Perforce](https://img.shields.io/badge/Perforce-404040?style=flat&logo=perforce&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
