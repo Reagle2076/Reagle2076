@@ -4,12 +4,14 @@ Game developer with a B.S. in Computer Science (Game Production) from **Drexel U
 I build gameplay systems and UI in Unity / C#, and I care about how a game feels in the player's hands — from menus and HUD feedback to enemy behavior and boss fights.
 
 - 🏆 **Nature's Grave** — 2nd Place, Gaming Category, Drexel CCI Senior Project Showcase 2021–22
-- 🎮 Currently working on new 2D and 3D game projects
+- 🎮 New: **Egg Rescue Squad**, a 2D stealth game I designed and directed
+- 🛠️ Currently working on a new 3D game project
 
 ### Featured Projects
 
 | | Project | My Role | Links |
 |---|---|---|---|
+| <img src="https://raw.githubusercontent.com/Reagle2076/egg-rescue-squad/main/screenshots/01_Egg_Rescue_Squad.jpg" width="220"> | **Egg Rescue Squad**<br>2D stealth game · solo project, 2026 | Game designer & director — idea, design and playtesting; built with AI tools (Gemini, Claude, GPT) | [Repo](https://github.com/Reagle2076/egg-rescue-squad) |
 | <img src="https://raw.githubusercontent.com/Reagle2076/Natures-Grave/main/docs/images/title.jpg" width="220"> | **Nature's Grave**<br>2D top-down action game · senior project · award-winning | UI/UX Developer — menu system, key rebinding, HUD, save slots | [Repo](https://github.com/Reagle2076/Natures-Grave) · [Trailer](https://youtu.be/5EvClqt6AeY) · [Play](https://hab79.itch.io/natures-grave) |
 | <img src="https://raw.githubusercontent.com/Reagle2076/Lucid-Flight/main/docs/images/title.png" width="220"> | **Lucid Flight**<br>2D roguelike platformer · team project | Gameplay programmer — enemy AI, bosses, power-ups, level systems | [Repo](https://github.com/Reagle2076/Lucid-Flight) · [Trailer](https://youtu.be/yJJBldHnrrw) |
 | <img src="https://raw.githubusercontent.com/Reagle2076/The-Void-Above/main/docs/images/hero.jpg" width="220"> | **The Void Above**<br>3D sci-fi action-adventure · team project | Enemy AI, opening cutscene, UI | [Repo](https://github.com/Reagle2076/The-Void-Above) · [Trailer](https://youtu.be/yDqHfcRXDhk) · [Play](https://ahnafnafee.itch.io/thevoidabove) |
