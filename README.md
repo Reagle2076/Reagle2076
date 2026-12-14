@@ -3,6 +3,8 @@
 Game developer with a B.S. in Computer Science (Game Production) from **Drexel University**.
 I build gameplay systems and UI in Unity / C#, and I care about how a game feels in the player's hands — from menus and HUD feedback to enemy behavior and boss fights.
 
+**🌐 Portfolio website: [reagle2076.github.io](https://reagle2076.github.io)** · [Portfolio PDF](https://reagle2076.github.io/Dawei_Chi_Game_Portfolio.pdf)
+
 - 🏆 **Nature's Grave** — 2nd Place, Gaming Category, Drexel CCI Senior Project Showcase 2021–22
 - 🎮 New: **Rainbow Guild**, a 3D browser auto-battler I designed and directed
 - 🎮 New: **Egg Rescue Squad**, a 2D stealth game I designed and directed
